@@ -1,4 +1,4 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["local>CHaerem/Homelab//renovate/default"]
+  "extends": ["local>CHaerem/renovate-config"]
 }
