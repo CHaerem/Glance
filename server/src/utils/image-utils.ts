@@ -4,12 +4,13 @@
  */
 
 import sharp from 'sharp';
+import type { FitEnum, Metadata } from 'sharp';
 
 /** Options for thumbnail creation */
 export interface ThumbnailOptions {
   width?: number;
   height?: number;
-  fit?: keyof sharp.FitEnum;
+  fit?: keyof FitEnum;
   format?: 'png' | 'jpeg';
 }
 
@@ -105,6 +106,6 @@ export async function createThumbnailFromRgb(
  */
 export async function getImageMetadata(
   source: Buffer | string
-): Promise<sharp.Metadata> {
+): Promise<Metadata> {
   return sharp(source).metadata();
 }
