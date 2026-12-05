@@ -30,7 +30,7 @@ jobs:
       server_changed: ${{ steps.filter.outputs.server == 'true' || inputs.force_server == true }}
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Detect changes
         id: filter
@@ -54,7 +54,7 @@ jobs:
       firmware_size: ${{ steps.build.outputs.size }}
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -111,7 +111,7 @@ jobs:
       image_tag: ${{ steps.meta.outputs.tags }}
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up QEMU
         uses: docker/setup-qemu-action@v3
@@ -162,7 +162,7 @@ jobs:
       (needs.build-esp32-client.result == 'success' || needs.build-server-docker.result == 'success')
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Join tailnet
         uses: tailscale/github-action@v3
