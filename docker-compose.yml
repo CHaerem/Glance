@@ -32,7 +32,7 @@ services:
       start_period: 40s
 
   loki:
-    image: grafana/loki:2.9.0
+    image: grafana/loki:2.9.17
     container_name: glance-loki
     ports:
       - "3100:3100"
